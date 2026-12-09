@@ -6,16 +6,22 @@ pycharm community edition 2025.2.4로 실행하였습니다.
 1. 파이썬 실행 가상환경 만들기
 pycharm 터미널에서 
 conda create -n rl_env python=3.10 -y
+
 conda activate rl_env
+
 cd 파일경로명
 
-2. 실행 라이브러리 만들기
+3. 실행 라이브러리 만들기
 pycharm 터미널에서 
 
 pip install gymnasium 
+
 pip install torch
+
 pip install stable_baselines3
+
 pip install pygame
+
 
 3. 파일 실행시키기
 pycharm 터미널에서
