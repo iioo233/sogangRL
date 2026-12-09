@@ -23,6 +23,8 @@ pycharm 터미널에서
 python PPO_train.py
 
 4. Deep Learing 모델 다운로드 링크
+
+   
 <실험1>
 https://github.com/iioo233/sogangRL/blob/main/models/ppo_coin_rpg_z_seed1263429713_1.zip
 https://github.com/iioo233/sogangRL/blob/main/models/ppo_coin_rpg_z_seed2074261858_1.zip
